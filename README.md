@@ -1,24 +1,82 @@
-<h1 align="center">Hey, I'm Toshith.N</h1>
-<h3 align="center">Aspiring Deep learning and ML Engineer with keen intrest on application development !</h3>
+<h1 align="center">Hi, I'm Toshith N</h1>
+<h3 align="center">
+Software Engineer in the making with interests in Backend Systems, Machine Learning, Data Science, and Problem Solving
+</h3>
 
+<hr/>
 
+<h3>About Me</h3>
 
-- 🌱 I'm currently pusinng into advanced **Pytorch,FastAPI,React.js,scikit-learn,**
+<ul>
+  <li>Undergraduate student with a strong interest in core computer science and software engineering</li>
+  <li>Actively working across <b>Backend Engineering, Machine Learning, and Data Science</b></li>
+  <li>Interested in <b>system architecture, low-level design (LLD), and high-level design (HLD)</b></li>
+  <li>Enjoys solving <b>data structures and algorithms</b> problems and reasoning about performance and edge cases</li>
+  <li>Focused on building <b>well-structured, scalable, and maintainable systems</b></li>
+</ul>
 
-- 📫 How to reach me **toshithworks0@gmail.com**
+<h3>Technical Interests</h3>
 
-<h3 align="left">Connect with me:</h3>
+<ul>
+  <li>Backend Development and API design</li>
+  <li>System Design: scalability, consistency, and performance trade-offs</li>
+  <li>Low-Level Design: object-oriented principles and design patterns</li>
+  <li>Machine Learning and Deep Learning: model development, evaluation, and deployment</li>
+  <li>Data Science and Statistical Computing using <b>Python and R</b></li>
+  <li>Problem Solving: data structures, algorithms, and complexity analysis</li>
+</ul>
+
+<h3>Data Science Stack</h3>
+
+<ul>
+  <li><b>Python:</b> NumPy, Pandas, Seaborn</li>
+  <li><b>R:</b> ggplot2, dplyr, tidyr</li>
+  <li>Exploratory Data Analysis, visualization, and statistical reasoning</li>
+</ul>
+
+<h3>Currently Working With</h3>
+
+<ul>
+  <li><b>Languages:</b> Python, Java, C, R</li>
+  <li><b>Frameworks & Tools:</b> PyTorch, scikit-learn, FastAPI, React.js,ClerkAuth, </li>
+  <li><b>Databases:</b> MySQL,Postgres</li>
+  <li><b>Version Control:</b> Git</li>
+</ul>
+
+<h3>Contact</h3>
+
+<ul>
+  <li>Email: <b>toshithworks0@gmail.com</b></li>
+</ul>
+
+<h3>Connect with Me</h3>
+
 <p align="left">
-<a href="https://linkedin.com/in/toshith n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="toshith n" height="30" width="40" /></a>
-<a href="https://instagram.com/toshith_0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="toshith_0" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/tether007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tether007" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/toshith-n" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/toshith_0" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
+  </a>
+  <a href="https://www.leetcode.com/tether007" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/package-summary.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/oracle-logo-1.svg" alt="oracle" width="40" height="40"/> </a> </p>
+<h3>Languages and Tools</h3>
 
+<p align="left">
+  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
+  <a href="https://www.r-project.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg" width="40" height="40"/></a>
+  <a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
+  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40"/></a>
+  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" width="40" height="40"/></a>
+  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></a>
+</p>
 
-
-<p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=tether007&show_icons=true&locale=en" alt="tether007" /></p>
-
-
+<p>
+  <img align="left" src="https://github-readme-stats.vercel.app/api?username=tether007&show_icons=true&locale=en" alt="GitHub Stats"/>
+</p>
