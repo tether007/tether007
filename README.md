@@ -3,12 +3,15 @@
   <img src="https://komarev.com/ghpvc/?username=tether007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<h1 align="center">Hi, I'm Toshith N</h1>
+<h1 align="center">
+  <img src="https://img.shields.io/badge/⚙️-grey?style=bump" />
+  Hey, I'm Toshith N
+</h1>
 
 <!-- Typing Animation (JetBrains Mono) -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=0E75B6&center=true&vCenter=true&width=900&lines=Backend+Engineering+and+System+Design+(LLD+%7C+HLD);Machine+Learning+and+Data+Science+(Python+and+R);Problem+Solving+with+Data+Structures+and+Algorithms"
+    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=C9CCD6&center=true&vCenter=true&width=900&lines=Backend+Engineering+and+System+Design+(LLD+%7C+HLD);Machine+Learning+and+Data+Science+(Python+and+R);Problem+Solving+with+Data+Structures+and+Algorithms"
     alt="Typing Animation"
   />
 </p>
