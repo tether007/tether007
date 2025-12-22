@@ -111,7 +111,3 @@
 
 <hr/>
 
-<!-- Contribution Snake Animation -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tether007/tether007/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
