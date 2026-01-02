@@ -108,9 +108,5 @@
   </a>
 </p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=tether007&show_icons=true&locale=en&hide_border=true" />
-</p>
 
-<hr/>
 
