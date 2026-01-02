@@ -52,7 +52,7 @@
 <ul>
   <li><b>Languages:</b> Python, Java, C, R</li>
   <li><b>Frameworks & Tools:</b> PyTorch, scikit-learn, FastAPI, React.js</li>
-  <li><b>Databases:</b> MySQL</li>
+  <li><b>Databases:</b> MySQL, Postgres</li>
   <li><b>Version Control:</b> Git</li>
 </ul>
 
