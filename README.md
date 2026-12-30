@@ -74,7 +74,10 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tether007&include_all_commits=true&show_icons=true&theme=aura" alt="Toshith's GitHub Stats" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=tether007&include_all_commits=true&show_icons=true&theme=aura"
+    alt="Toshith's GitHub Stats"
+  />
 </p>
 <h3>Languages and Tools</h3>
 
