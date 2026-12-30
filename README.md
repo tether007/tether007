@@ -72,8 +72,10 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
   </a>
 </p>
-[![Toshith's GitHub stats](https://github-readme-stats.vercel.app/api?username=MitkoVtori&include_all_commits=true&theme=aura)](https://github.com/anuraghazra/github-readme-stats)
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tether007&include_all_commits=true&show_icons=true&theme=aura" alt="Toshith's GitHub Stats" />
+</p>
 <h3>Languages and Tools</h3>
 
 <p align="left">
